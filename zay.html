@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zay Shop</title>
+  <link rel="stylesheet" href="zay.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Zay Shop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+        aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarScroll">
+        <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Shop</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarScrollingDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarScrollingDropdown">
+              <li><a class="dropdown-item" href="#">Clothing</a></li>
+              <li><a class="dropdown-item" href="#">Accessories</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">All Products</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselExampleIndicators" class="carousel slide container" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+      aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+      aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+      aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/za.jpg" class="d-block w-100" alt="Slide 1">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Slide 1 Heading</h5>
+        <p>This is a short description for slide 1.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/za.jpg" class="d-block w-100" alt="Slide 2">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Slide 2 Heading</h5>
+        <p>This is a short description for slide 2.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/za.jpg" class="d-block w-100" alt="Slide 3">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Slide 3 Heading</h5>
+        <p>This is a short description for slide 3.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+    data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+    data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+  
+<p class="text">Categories of The Month</p>
+<div class="cate">
+  <div class="a">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqD6EORSWJdOwHrlMRcgH0yr0IW_QR2lOhJw&s" alt="">
+    <p class="p1">Watches</p>
+    <button class="go">Go Shop</button>
+  </div>
+  <div class="a">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIXJ7E_RqFBnR43X_fJ19fsCXY12nUb47ZyA&s" alt="">
+    <p class="p2">Shoes</p>
+    <button class="go">Go Shop</button>
+  </div>
+  <div class="a">
+    <img src="images\spec.jpg" alt="">
+    <p class="p3">Accessories</p>
+    <button class="go">Go Shop</button>
+  </div>
+ 
+</div>
+
+<h1>Products</h1>
+<div class="products">
+  <div class="pr">
+   <img src="images\zayshoe.jpg" alt="">
+   <p class="rate">890</p>
+   <button class="bt" onclick="popup('images/zayshoe.jpg', 'Boot', 890)">Buy</button>
+  </div>
+  <div class="pr">
+    <img src="images\shoe1.jpg" alt="">
+    <p class="rate">850</p>
+    <button class="bt" onclick="popup('images/shoe1.jpg', 'Boot', 850)">Buy</button>
+  </div>
+  <div class="pr">
+    <img src="images\sh.jpg" alt="">
+    <p class="rate">800</p>
+    <button class="bt">Buy</button>
+  </div>
+  <div class="pr">
+    <img src="images\shoe.jpg" alt="">
+    <p class="rate">900</p>
+    <button class="bt">Buy</button>
+  </div>
+  <div class="pr">
+    <img src="images\zayshoe.jpg" alt="">
+    <p class="rate">700</p>
+    <button class="bt">Buy</button>
+  </div>
+</div>
+
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+    crossorigin="anonymous"></script>
+
+   <script>
+
+function popup(image, productName, price) {
+  const oldPopup = document.querySelector('.center-div');
+  if (oldPopup) oldPopup.remove();
+
+  var main = document.createElement('div');
+  main.setAttribute('class', 'center-div');
+  document.body.appendChild(main);
+
+  var popup = document.createElement('div');
+  popup.setAttribute('class', 'center');
+  main.appendChild(popup);
+
+  var close = document.createElement('a');
+  close.setAttribute('class', 'close');
+  close.innerText = 'X';
+  close.onclick = function () {
+    main.remove();
+  };
+  popup.appendChild(close);
+
+  var contentWrapper = document.createElement('div');
+  contentWrapper.className = 'popup-wrapper';
+  popup.appendChild(contentWrapper);
+
+  // Left Side
+  var left = document.createElement('div');
+  left.className = 'popup-left';
+  contentWrapper.appendChild(left);
+
+  var img = document.createElement('img');
+  img.src = image;
+  img.className = 'popup-img';
+  left.appendChild(img);
+
+  var name = document.createElement('p');
+  name.className = 'product-name';
+  name.innerText = productName;
+  left.appendChild(name);
+
+  var priceTag = document.createElement('p');
+  priceTag.className = 'total-price';
+  priceTag.innerText = price;
+  left.appendChild(priceTag);
+
+  var qtyBox = document.createElement('div');
+  qtyBox.className = 'qty-box';
+
+  var quantity = 1;
+
+  var minus = document.createElement('button');
+  minus.className = 'qty-btn';
+  minus.innerText = '-';
+  qtyBox.appendChild(minus);
+
+  var qty = document.createElement('input');
+  qty.type = 'text';
+  qty.value = quantity;
+  qty.readOnly = true;
+  qty.className = 'qty-input';
+  qtyBox.appendChild(qty);
+
+  var plus = document.createElement('button');
+  plus.className = 'qty-btn';
+  plus.innerText = '+';
+  qtyBox.appendChild(plus);
+
+  left.appendChild(qtyBox);
+
+  function updatePriceDisplay() {
+    qty.value = quantity;
+    priceTag.innerText = (price * quantity);
+  }
+
+  plus.onclick = function () {
+    quantity++;
+    updatePriceDisplay();
+  };
+
+  minus.onclick = function () {
+    if (quantity > 1) {
+      quantity--;
+      updatePriceDisplay();
+    }
+  };
+
+  // Right Side
+  var right = document.createElement('div');
+  right.className = 'popup-right';
+  contentWrapper.appendChild(right);
+
+  var title = document.createElement('h2');
+  title.innerText = 'Enter Your Details';
+  title.className = 'form-title';
+  right.appendChild(title);
+
+  var input = document.createElement('input');
+  input.type = 'text';
+  input.placeholder = 'Your Name';
+  input.className = 'form-input';
+  right.appendChild(input);
+
+  var textarea = document.createElement('textarea');
+  textarea.placeholder = 'Address';
+  textarea.className = 'form-textarea';
+  right.appendChild(textarea);
+
+  var btn = document.createElement('button');
+  btn.className = 'form-button';
+  btn.innerText = 'Buy';
+  btn.onclick = function () {
+    main.remove();
+  };
+  right.appendChild(btn);
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popup Example</title>
+  <style>
+    .popup {
+      display: none; /* hide by default */
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 20px;
+      border: 1px solid black;
+      box-shadow: 0 0 10px gray;
+      z-index: 1000;
+    }
+
+    .close {
+      text-align: right;
+    }
+
+    .close a {
+      text-decoration: none;
+      color: red;
+      font-weight: bold;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="b">
+  <img src="images/ri.jpg" alt="" width="100">
+  <p>Rice</p>
+  <p>$18.00</p>
+  <button onclick="showPopup()">Buy</button>
+</div>
+
+<div class="popup" id="popup">
+  <div class="close">
+    <a href="#" onclick="hidePopup()">X</a>
+  </div>
+  <img src="images/ri.jpg" alt="" width="100">
+  <p>Rice</p>
+  <button>+</button>
+  <button>1</button>
+  <button>-</button><br><br>
+  <button>Buy</button>
+</div>
+
+<script>
+  function showPopup() {
+    document.getElementById("popup").style.display = "block";
+  }
+
+  function hidePopup() {
+    document.getElementById("popup").style.display = "none";
+  }
+</script>
+
+</body>
+</html>

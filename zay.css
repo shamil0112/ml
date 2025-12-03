@@ -1,0 +1,309 @@
+
+body {
+  font-family:sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+h1, .text {
+  text-align: center;
+  color: #333;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin: 40px 0 20px;
+}
+
+.text {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 40px;
+}
+
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 40px;
+}
+
+
+.carousel {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.carousel-inner img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-caption p {
+  font-size: 1.1rem;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Search */
+.form-control {
+  border-radius: 20px;
+}
+
+.btn-outline-success {
+  border-radius: 20px;
+}
+
+/* Categories */
+.cate {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.a {
+  width: 220px;
+  text-align: center;
+}
+
+.a img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.p1, .p2, .p3 {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.go {
+  margin-top: 10px;
+  color: white;
+  background-color: green;
+  border: none;
+  height: 35px;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Products */
+.products {
+  display:flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px;
+}
+
+.pr {
+  border-radius: 15px;
+  height: 350px;
+  width: 200px;
+  background-color: white;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.pr img {
+  height: 150px;
+  width: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.rate {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+  margin: 10px 0;
+}
+
+.bt {
+  height: 40px;
+  width: 100px;
+  border: none;
+  background-color: #0b7bb0;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bt:hover {
+  background-color: #095a82;
+}
+
+/* Popup */
+.center-div {
+  position: fixed;
+  top:0;
+  left: 50%;
+  width:100%;
+  height: 500px;
+  max-width: 600px;
+  z-index: 1050;
+}
+
+.center {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  position: relative;
+  width: 100%;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.popup-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Left side product details */
+.popup-left {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.popup-img {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product-name {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.total-price {
+  font-size: 18px;
+  color: green;
+  margin: 10px 0;
+}
+
+.qty-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.qty-btn {
+  padding: 6px 12px;
+  font-size: 18px;
+  background-color: #eee;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.qty-btn:hover {
+  background-color: #ddd;
+}
+
+.qty-input {
+  width: 40px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Right side form */
+.popup-right {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.form-input,
+.form-textarea {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.form-textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+.form-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.form-button:hover {
+  background-color: #45a049;
+}
+
+/* Close Button (SVG) */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 5px;
+}
+
+.close svg {
+  stroke: #333;
+}
+
+.close svg:hover {
+  stroke: red;
+}
+
+
+@media (max-width: 768px) {
+  .popup-wrapper {
+    flex-direction: column;
+  }
+
+  .popup-left,
+  .popup-right {
+    width: 100%;
+  }
+
+  .center {
+    padding: 20px;
+  }
+}
